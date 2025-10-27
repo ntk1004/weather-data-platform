@@ -1,0 +1,68 @@
+[2025-08-24T04:21:20.970+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: user_automation.stream_data_from_api manual__2025-08-24T00:00:00+00:00 [queued]>
+[2025-08-24T04:21:20.976+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: user_automation.stream_data_from_api manual__2025-08-24T00:00:00+00:00 [queued]>
+[2025-08-24T04:21:20.977+0000] {taskinstance.py:1361} INFO - Starting attempt 1 of 1
+[2025-08-24T04:21:20.987+0000] {taskinstance.py:1382} INFO - Executing <Task(PythonOperator): stream_data_from_api> on 2025-08-24 00:00:00+00:00
+[2025-08-24T04:21:20.990+0000] {standard_task_runner.py:57} INFO - Started process 94 to run task
+[2025-08-24T04:21:20.994+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'user_automation', 'stream_data_from_api', 'manual__2025-08-24T00:00:00+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/kafka_stream.py', '--cfg-path', '/tmp/tmpylh5f3fi']
+[2025-08-24T04:21:20.997+0000] {standard_task_runner.py:85} INFO - Job 5: Subtask stream_data_from_api
+[2025-08-24T04:21:21.071+0000] {task_command.py:415} INFO - Running <TaskInstance: user_automation.stream_data_from_api manual__2025-08-24T00:00:00+00:00 [running]> on host 953cf0933c7f
+[2025-08-24T04:21:21.144+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airscholar' AIRFLOW_CTX_DAG_ID='user_automation' AIRFLOW_CTX_TASK_ID='stream_data_from_api' AIRFLOW_CTX_EXECUTION_DATE='2025-08-24T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-08-24T00:00:00+00:00'
+[2025-08-24T04:21:21.182+0000] {conn.py:380} INFO - <BrokerConnection node_id=bootstrap-0 host=broker:29092 <connecting> [IPv4 ('172.18.0.8', 29092)]>: connecting to broker:29092 [('172.18.0.8', 29092) IPv4]
+[2025-08-24T04:21:21.183+0000] {conn.py:1205} INFO - Probing node bootstrap-0 broker version
+[2025-08-24T04:21:21.184+0000] {conn.py:410} INFO - <BrokerConnection node_id=bootstrap-0 host=broker:29092 <connecting> [IPv4 ('172.18.0.8', 29092)]>: Connection complete.
+[2025-08-24T04:21:21.290+0000] {conn.py:1267} INFO - Broker version identified as 2.5.0
+[2025-08-24T04:21:21.291+0000] {conn.py:1268} INFO - Set configuration api_version=(2, 5, 0) to skip auto check_version requests on startup
+[2025-08-24T04:21:21.839+0000] {conn.py:380} INFO - <BrokerConnection node_id=1 host=broker:29092 <connecting> [IPv4 ('172.18.0.8', 29092)]>: connecting to broker:29092 [('172.18.0.8', 29092) IPv4]
+[2025-08-24T04:21:21.840+0000] {conn.py:410} INFO - <BrokerConnection node_id=1 host=broker:29092 <connecting> [IPv4 ('172.18.0.8', 29092)]>: Connection complete.
+[2025-08-24T04:21:21.841+0000] {conn.py:919} INFO - <BrokerConnection node_id=bootstrap-0 host=broker:29092 <connected> [IPv4 ('172.18.0.8', 29092)]>: Closing connection. 
+[2025-08-24T04:21:21.844+0000] {kafka_stream.py:76} INFO - Message 1 sent successfully to topic users_created partition 0 offset 87
+[2025-08-24T04:21:23.254+0000] {kafka_stream.py:76} INFO - Message 2 sent successfully to topic users_created partition 0 offset 88
+[2025-08-24T04:21:24.648+0000] {kafka_stream.py:76} INFO - Message 3 sent successfully to topic users_created partition 0 offset 89
+[2025-08-24T04:21:26.212+0000] {kafka_stream.py:76} INFO - Message 4 sent successfully to topic users_created partition 0 offset 90
+[2025-08-24T04:21:27.616+0000] {kafka_stream.py:76} INFO - Message 5 sent successfully to topic users_created partition 0 offset 91
+[2025-08-24T04:21:29.024+0000] {kafka_stream.py:76} INFO - Message 6 sent successfully to topic users_created partition 0 offset 92
+[2025-08-24T04:21:30.426+0000] {kafka_stream.py:76} INFO - Message 7 sent successfully to topic users_created partition 0 offset 93
+[2025-08-24T04:21:31.830+0000] {kafka_stream.py:76} INFO - Message 8 sent successfully to topic users_created partition 0 offset 94
+[2025-08-24T04:21:33.365+0000] {kafka_stream.py:76} INFO - Message 9 sent successfully to topic users_created partition 0 offset 95
+[2025-08-24T04:21:34.769+0000] {kafka_stream.py:76} INFO - Message 10 sent successfully to topic users_created partition 0 offset 96
+[2025-08-24T04:21:36.202+0000] {kafka_stream.py:76} INFO - Message 11 sent successfully to topic users_created partition 0 offset 97
+[2025-08-24T04:21:36.407+0000] {kafka_stream.py:76} INFO - Message 12 sent successfully to topic users_created partition 0 offset 98
+[2025-08-24T04:21:37.802+0000] {kafka_stream.py:76} INFO - Message 13 sent successfully to topic users_created partition 0 offset 99
+[2025-08-24T04:21:39.224+0000] {kafka_stream.py:76} INFO - Message 14 sent successfully to topic users_created partition 0 offset 100
+[2025-08-24T04:21:40.609+0000] {kafka_stream.py:76} INFO - Message 15 sent successfully to topic users_created partition 0 offset 101
+[2025-08-24T04:21:42.062+0000] {kafka_stream.py:76} INFO - Message 16 sent successfully to topic users_created partition 0 offset 102
+[2025-08-24T04:21:43.496+0000] {kafka_stream.py:76} INFO - Message 17 sent successfully to topic users_created partition 0 offset 103
+[2025-08-24T04:21:44.985+0000] {kafka_stream.py:76} INFO - Message 18 sent successfully to topic users_created partition 0 offset 104
+[2025-08-24T04:21:46.402+0000] {kafka_stream.py:76} INFO - Message 19 sent successfully to topic users_created partition 0 offset 105
+[2025-08-24T04:21:47.836+0000] {kafka_stream.py:76} INFO - Message 20 sent successfully to topic users_created partition 0 offset 106
+[2025-08-24T04:21:49.432+0000] {kafka_stream.py:76} INFO - Message 21 sent successfully to topic users_created partition 0 offset 107
+[2025-08-24T04:21:50.815+0000] {kafka_stream.py:76} INFO - Message 22 sent successfully to topic users_created partition 0 offset 108
+[2025-08-24T04:21:52.212+0000] {kafka_stream.py:76} INFO - Message 23 sent successfully to topic users_created partition 0 offset 109
+[2025-08-24T04:21:53.620+0000] {kafka_stream.py:76} INFO - Message 24 sent successfully to topic users_created partition 0 offset 110
+[2025-08-24T04:21:55.019+0000] {kafka_stream.py:76} INFO - Message 25 sent successfully to topic users_created partition 0 offset 111
+[2025-08-24T04:21:56.472+0000] {kafka_stream.py:76} INFO - Message 26 sent successfully to topic users_created partition 0 offset 112
+[2025-08-24T04:21:58.842+0000] {kafka_stream.py:76} INFO - Message 27 sent successfully to topic users_created partition 0 offset 113
+[2025-08-24T04:22:00.297+0000] {kafka_stream.py:76} INFO - Message 28 sent successfully to topic users_created partition 0 offset 114
+[2025-08-24T04:22:01.827+0000] {kafka_stream.py:76} INFO - Message 29 sent successfully to topic users_created partition 0 offset 115
+[2025-08-24T04:22:03.284+0000] {kafka_stream.py:76} INFO - Message 30 sent successfully to topic users_created partition 0 offset 116
+[2025-08-24T04:22:04.737+0000] {kafka_stream.py:76} INFO - Message 31 sent successfully to topic users_created partition 0 offset 117
+[2025-08-24T04:22:04.962+0000] {kafka_stream.py:76} INFO - Message 32 sent successfully to topic users_created partition 0 offset 118
+[2025-08-24T04:22:06.885+0000] {kafka_stream.py:76} INFO - Message 33 sent successfully to topic users_created partition 0 offset 119
+[2025-08-24T04:22:08.282+0000] {kafka_stream.py:76} INFO - Message 34 sent successfully to topic users_created partition 0 offset 120
+[2025-08-24T04:22:09.670+0000] {kafka_stream.py:76} INFO - Message 35 sent successfully to topic users_created partition 0 offset 121
+[2025-08-24T04:22:11.073+0000] {kafka_stream.py:76} INFO - Message 36 sent successfully to topic users_created partition 0 offset 122
+[2025-08-24T04:22:12.490+0000] {kafka_stream.py:76} INFO - Message 37 sent successfully to topic users_created partition 0 offset 123
+[2025-08-24T04:22:13.887+0000] {kafka_stream.py:76} INFO - Message 38 sent successfully to topic users_created partition 0 offset 124
+[2025-08-24T04:22:15.365+0000] {kafka_stream.py:76} INFO - Message 39 sent successfully to topic users_created partition 0 offset 125
+[2025-08-24T04:22:16.786+0000] {kafka_stream.py:76} INFO - Message 40 sent successfully to topic users_created partition 0 offset 126
+[2025-08-24T04:22:18.219+0000] {kafka_stream.py:76} INFO - Message 41 sent successfully to topic users_created partition 0 offset 127
+[2025-08-24T04:22:19.597+0000] {kafka_stream.py:76} INFO - Message 42 sent successfully to topic users_created partition 0 offset 128
+[2025-08-24T04:22:21.040+0000] {kafka_stream.py:76} INFO - Message 43 sent successfully to topic users_created partition 0 offset 129
+[2025-08-24T04:22:22.043+0000] {kafka_stream.py:84} INFO - Streaming completed. Total messages sent: 43
+[2025-08-24T04:22:22.044+0000] {kafka.py:483} INFO - Closing the Kafka producer with 9223372036.0 secs timeout.
+[2025-08-24T04:22:22.046+0000] {conn.py:919} INFO - <BrokerConnection node_id=1 host=broker:29092 <connected> [IPv4 ('172.18.0.8', 29092)]>: Closing connection. 
+[2025-08-24T04:22:22.048+0000] {kafka_stream.py:92} INFO - Kafka producer closed
+[2025-08-24T04:22:22.049+0000] {python.py:194} INFO - Done. Returned value was: None
+[2025-08-24T04:22:22.065+0000] {taskinstance.py:1400} INFO - Marking task as SUCCESS. dag_id=user_automation, task_id=stream_data_from_api, execution_date=20250824T000000, start_date=20250824T042120, end_date=20250824T042222
+[2025-08-24T04:22:22.083+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2025-08-24T04:22:22.102+0000] {taskinstance.py:2784} INFO - 1 downstream tasks scheduled from follow-on schedule check

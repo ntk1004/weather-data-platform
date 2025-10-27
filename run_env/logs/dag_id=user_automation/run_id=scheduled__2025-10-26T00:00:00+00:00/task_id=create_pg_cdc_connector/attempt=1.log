@@ -1,0 +1,26 @@
+[2025-10-27T19:52:38.612+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: user_automation.create_pg_cdc_connector scheduled__2025-10-26T00:00:00+00:00 [queued]>
+[2025-10-27T19:52:38.630+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: user_automation.create_pg_cdc_connector scheduled__2025-10-26T00:00:00+00:00 [queued]>
+[2025-10-27T19:52:38.630+0000] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2025-10-27T19:52:38.654+0000] {taskinstance.py:1380} INFO - Executing <Task(BashOperator): create_pg_cdc_connector> on 2025-10-26 00:00:00+00:00
+[2025-10-27T19:52:38.673+0000] {standard_task_runner.py:57} INFO - Started process 59 to run task
+[2025-10-27T19:52:38.680+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'user_automation', 'create_pg_cdc_connector', 'scheduled__2025-10-26T00:00:00+00:00', '--job-id', '35', '--raw', '--subdir', 'DAGS_FOLDER/kafka_stream.py', '--cfg-path', '/tmp/tmpjymkfuto']
+[2025-10-27T19:52:38.686+0000] {standard_task_runner.py:85} INFO - Job 35: Subtask create_pg_cdc_connector
+[2025-10-27T19:52:38.779+0000] {task_command.py:415} INFO - Running <TaskInstance: user_automation.create_pg_cdc_connector scheduled__2025-10-26T00:00:00+00:00 [running]> on host 7f5d21642e48
+[2025-10-27T19:52:38.899+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airscholar' AIRFLOW_CTX_DAG_ID='user_automation' AIRFLOW_CTX_TASK_ID='create_pg_cdc_connector' AIRFLOW_CTX_EXECUTION_DATE='2025-10-26T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-10-26T00:00:00+00:00'
+[2025-10-27T19:52:38.902+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-10-27T19:52:38.904+0000] {subprocess.py:75} INFO - Running command: ['/bin/bash', '-c', 'bash /opt/***/script/run.sh register_connector /opt/***/config/postgresql-cdc.json']
+[2025-10-27T19:52:38.926+0000] {subprocess.py:86} INFO - Output:
+[2025-10-27T19:52:38.935+0000] {subprocess.py:93} INFO - Registering a new connector from /opt/***/config/postgresql-cdc.json
+[2025-10-27T19:52:38.952+0000] {subprocess.py:93} INFO -   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+[2025-10-27T19:52:38.953+0000] {subprocess.py:93} INFO -                                  Dload  Upload   Total   Spent    Left  Speed
+[2025-10-27T19:52:42.956+0000] {subprocess.py:93} INFO -   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0curl: (6) Could not resolve host: debezium
+[2025-10-27T19:52:42.959+0000] {subprocess.py:97} INFO - Command exited with return code 6
+[2025-10-27T19:52:42.977+0000] {taskinstance.py:1935} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/bash.py", line 210, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 6.
+[2025-10-27T19:52:42.983+0000] {taskinstance.py:1398} INFO - Marking task as FAILED. dag_id=user_automation, task_id=create_pg_cdc_connector, execution_date=20251026T000000, start_date=20251027T195238, end_date=20251027T195242
+[2025-10-27T19:52:43.007+0000] {standard_task_runner.py:104} ERROR - Failed to execute job 35 for task create_pg_cdc_connector (Bash command failed. The command returned a non-zero exit code 6.; 59)
+[2025-10-27T19:52:43.045+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 1
+[2025-10-27T19:52:43.082+0000] {taskinstance.py:2776} INFO - 0 downstream tasks scheduled from follow-on schedule check

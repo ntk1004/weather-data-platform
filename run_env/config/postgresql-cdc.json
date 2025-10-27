@@ -1,0 +1,17 @@
+{
+  "name": "devices-cdc",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "database.hostname": "weather_postgres",
+    "database.port": "5432",
+    "database.user": "wt",
+    "database.password": "wt",
+    "database.dbname": "weather_db",
+    "plugin.name": "pgoutput",
+    "database.server.name": "test",
+    "table.include.list": "public.weather_data",
+    "slot.name": "weather_slot",
+    "publication.name": "weather_pub",
+    "snapshot.mode": "initial"
+  }
+}

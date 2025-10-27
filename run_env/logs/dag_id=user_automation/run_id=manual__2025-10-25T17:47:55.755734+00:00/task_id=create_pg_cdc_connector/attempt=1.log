@@ -1,0 +1,2 @@
+[2025-10-25T18:41:22.063+0000] {taskinstance.py:1147} INFO - Dependencies not met for <TaskInstance: user_automation.create_pg_cdc_connector manual__2025-10-25T17:47:55.755734+00:00 [failed]>, dependency 'Task Instance State' FAILED: Task is in the 'failed' state.
+[2025-10-25T18:41:22.070+0000] {local_task_job_runner.py:154} INFO - Task is not able to be run

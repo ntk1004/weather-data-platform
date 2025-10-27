@@ -1,0 +1,29 @@
+[2025-10-25T13:31:19.017+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: user_automation.create_pg_cdc_connector manual__2025-10-25T13:31:17.999488+00:00 [queued]>
+[2025-10-25T13:31:19.024+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: user_automation.create_pg_cdc_connector manual__2025-10-25T13:31:17.999488+00:00 [queued]>
+[2025-10-25T13:31:19.024+0000] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2025-10-25T13:31:19.034+0000] {taskinstance.py:1380} INFO - Executing <Task(BashOperator): create_pg_cdc_connector> on 2025-10-25 13:31:17.999488+00:00
+[2025-10-25T13:31:19.039+0000] {standard_task_runner.py:57} INFO - Started process 219 to run task
+[2025-10-25T13:31:19.042+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'user_automation', 'create_pg_cdc_connector', 'manual__2025-10-25T13:31:17.999488+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/kafka_stream.py', '--cfg-path', '/tmp/tmpfstqq0v1']
+[2025-10-25T13:31:19.047+0000] {standard_task_runner.py:85} INFO - Job 4: Subtask create_pg_cdc_connector
+[2025-10-25T13:31:19.108+0000] {task_command.py:415} INFO - Running <TaskInstance: user_automation.create_pg_cdc_connector manual__2025-10-25T13:31:17.999488+00:00 [running]> on host 3a530ff965fe
+[2025-10-25T13:31:19.177+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airscholar' AIRFLOW_CTX_DAG_ID='user_automation' AIRFLOW_CTX_TASK_ID='create_pg_cdc_connector' AIRFLOW_CTX_EXECUTION_DATE='2025-10-25T13:31:17.999488+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-25T13:31:17.999488+00:00'
+[2025-10-25T13:31:19.178+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-10-25T13:31:19.179+0000] {subprocess.py:75} INFO - Running command: ['/bin/bash', '-c', 'bash /opt/***/script/run.sh register_connector /opt/***/config/postgres-cdc.json']
+[2025-10-25T13:31:19.190+0000] {subprocess.py:86} INFO - Output:
+[2025-10-25T13:31:19.194+0000] {subprocess.py:93} INFO - Registering a new connector from /opt/***/config/postgres-cdc.json
+[2025-10-25T13:31:19.204+0000] {subprocess.py:93} INFO - Warning: Couldn't read data from file "/opt/***/config/postgres-cdc.json",
+[2025-10-25T13:31:19.205+0000] {subprocess.py:93} INFO - Warning: this makes an empty POST.
+[2025-10-25T13:31:19.205+0000] {subprocess.py:93} INFO -   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+[2025-10-25T13:31:19.205+0000] {subprocess.py:93} INFO -                                  Dload  Upload   Total   Spent    Left  Speed
+[2025-10-25T13:31:19.535+0000] {subprocess.py:93} INFO -   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    33  100    33    0     0    100      0 --:--:-- --:--:-- --:--:--   100
+[2025-10-25T13:31:19.536+0000] {subprocess.py:93} INFO - HTTP/1.1 500 Internal Server Error
+[2025-10-25T13:31:19.536+0000] {subprocess.py:93} INFO - Date: Sat, 25 Oct 2025 13:31:19 GMT
+[2025-10-25T13:31:19.536+0000] {subprocess.py:93} INFO - Content-Type: application/json
+[2025-10-25T13:31:19.536+0000] {subprocess.py:93} INFO - Content-Length: 33
+[2025-10-25T13:31:19.536+0000] {subprocess.py:93} INFO - Server: Jetty(9.4.44.v20210927)
+[2025-10-25T13:31:19.536+0000] {subprocess.py:93} INFO - 
+[2025-10-25T13:31:19.537+0000] {subprocess.py:93} INFO - {"error_code":500,"message":null}
+[2025-10-25T13:31:19.538+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-10-25T13:31:19.563+0000] {taskinstance.py:1398} INFO - Marking task as SUCCESS. dag_id=user_automation, task_id=create_pg_cdc_connector, execution_date=20251025T133117, start_date=20251025T133119, end_date=20251025T133119
+[2025-10-25T13:31:19.625+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2025-10-25T13:31:19.652+0000] {taskinstance.py:2776} INFO - 1 downstream tasks scheduled from follow-on schedule check

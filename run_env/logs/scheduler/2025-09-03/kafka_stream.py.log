@@ -1,0 +1,1502 @@
+[2025-09-03T00:56:31.020+0000] {processor.py:157} INFO - Started process (PID=208) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:56:31.024+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T00:56:31.029+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:56:31.028+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:56:31.421+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:56:31.329+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T00:56:31.456+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:56:31.542+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.535 seconds
+[2025-09-03T00:57:01.715+0000] {processor.py:157} INFO - Started process (PID=209) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:57:01.716+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T00:57:01.717+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:57:01.717+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:57:01.738+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:57:01.734+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T00:57:01.739+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:57:01.754+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.040 seconds
+[2025-09-03T00:57:31.803+0000] {processor.py:157} INFO - Started process (PID=210) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:57:31.804+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T00:57:31.805+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:57:31.805+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:57:31.835+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:57:31.830+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T00:57:31.837+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:57:31.866+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.066 seconds
+[2025-09-03T00:58:02.008+0000] {processor.py:157} INFO - Started process (PID=211) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:58:02.010+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T00:58:02.015+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:58:02.013+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:58:02.089+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:58:02.073+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T00:58:02.093+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:58:02.140+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.137 seconds
+[2025-09-03T00:58:32.334+0000] {processor.py:157} INFO - Started process (PID=212) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:58:32.336+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T00:58:32.338+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:58:32.338+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:58:32.403+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:58:32.390+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T00:58:32.410+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:58:32.448+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.120 seconds
+[2025-09-03T00:59:02.697+0000] {processor.py:157} INFO - Started process (PID=213) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:59:02.699+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T00:59:02.701+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:59:02.701+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:59:02.772+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:59:02.758+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T00:59:02.776+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:59:02.812+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.121 seconds
+[2025-09-03T00:59:33.000+0000] {processor.py:157} INFO - Started process (PID=214) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:59:33.002+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T00:59:33.004+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:59:33.003+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:59:33.059+0000] {logging_mixin.py:151} INFO - [2025-09-03T00:59:33.049+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T00:59:33.063+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T00:59:33.101+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.106 seconds
+[2025-09-03T01:00:03.453+0000] {processor.py:157} INFO - Started process (PID=215) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T01:00:03.455+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T01:00:03.457+0000] {logging_mixin.py:151} INFO - [2025-09-03T01:00:03.457+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T01:00:03.530+0000] {logging_mixin.py:151} INFO - [2025-09-03T01:00:03.517+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T01:00:03.535+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T01:00:03.566+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.119 seconds
+[2025-09-03T01:00:33.836+0000] {processor.py:157} INFO - Started process (PID=216) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T01:00:33.849+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T01:00:33.854+0000] {logging_mixin.py:151} INFO - [2025-09-03T01:00:33.852+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T01:00:33.921+0000] {logging_mixin.py:151} INFO - [2025-09-03T01:00:33.906+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T01:00:33.927+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T01:00:33.980+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.152 seconds
+[2025-09-03T01:01:04.364+0000] {processor.py:157} INFO - Started process (PID=217) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T01:01:04.366+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T01:01:04.368+0000] {logging_mixin.py:151} INFO - [2025-09-03T01:01:04.367+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T01:01:04.417+0000] {logging_mixin.py:151} INFO - [2025-09-03T01:01:04.406+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T01:01:04.421+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T01:01:04.456+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.097 seconds
+[2025-09-03T09:36:45.223+0000] {processor.py:157} INFO - Started process (PID=21) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:36:45.225+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:36:45.226+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:36:45.226+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:36:45.261+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:36:45.253+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:36:45.264+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:36:45.282+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.063 seconds
+[2025-09-03T09:37:15.630+0000] {processor.py:157} INFO - Started process (PID=22) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:37:15.631+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:37:15.632+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:37:15.632+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:37:15.738+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:37:15.706+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:37:15.746+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:37:15.781+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.155 seconds
+[2025-09-03T09:37:45.844+0000] {processor.py:157} INFO - Started process (PID=23) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:37:45.846+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:37:45.848+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:37:45.847+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:37:45.899+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:37:45.889+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:37:45.902+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:37:45.938+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.098 seconds
+[2025-09-03T09:38:16.569+0000] {processor.py:157} INFO - Started process (PID=24) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:38:16.570+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:38:16.571+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:38:16.571+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:38:16.596+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:38:16.591+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:38:16.598+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:38:16.617+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.051 seconds
+[2025-09-03T09:38:46.846+0000] {processor.py:157} INFO - Started process (PID=25) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:38:46.848+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:38:46.852+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:38:46.851+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:38:46.928+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:38:46.916+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:38:46.931+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:38:46.954+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.113 seconds
+[2025-09-03T09:39:17.253+0000] {processor.py:157} INFO - Started process (PID=26) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:39:17.255+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:39:17.256+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:39:17.256+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:39:17.286+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:39:17.280+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:39:17.288+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:39:17.307+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.056 seconds
+[2025-09-03T09:39:48.355+0000] {processor.py:157} INFO - Started process (PID=27) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:39:48.357+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:39:48.358+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:39:48.357+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:39:48.379+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:39:48.376+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:39:48.381+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:39:48.398+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.046 seconds
+[2025-09-03T09:40:19.216+0000] {processor.py:157} INFO - Started process (PID=28) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:40:19.217+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:40:19.218+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:40:19.218+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:40:19.254+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:40:19.250+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:40:19.256+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:40:19.277+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.066 seconds
+[2025-09-03T09:40:49.839+0000] {processor.py:157} INFO - Started process (PID=29) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:40:49.841+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:40:49.842+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:40:49.841+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:40:49.866+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:40:49.862+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:40:49.867+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:40:49.883+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.048 seconds
+[2025-09-03T09:41:20.669+0000] {processor.py:157} INFO - Started process (PID=30) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:41:20.672+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:41:20.684+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:41:20.684+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:41:20.756+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:41:20.748+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:41:20.758+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:41:20.778+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.113 seconds
+[2025-09-03T09:41:51.586+0000] {processor.py:157} INFO - Started process (PID=31) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:41:51.587+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:41:51.588+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:41:51.588+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:41:51.612+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:41:51.607+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:41:51.613+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:41:51.634+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.051 seconds
+[2025-09-03T09:42:22.254+0000] {processor.py:157} INFO - Started process (PID=32) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:42:22.255+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:42:22.257+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:42:22.256+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:42:22.285+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:42:22.281+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:42:22.286+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:42:22.305+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.054 seconds
+[2025-09-03T09:42:53.191+0000] {processor.py:157} INFO - Started process (PID=33) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:42:53.193+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:42:53.195+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:42:53.195+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:42:53.240+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:42:53.233+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:42:53.243+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:42:53.261+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.075 seconds
+[2025-09-03T09:43:23.457+0000] {processor.py:157} INFO - Started process (PID=34) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:43:23.459+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:43:23.460+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:43:23.459+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:43:23.493+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:43:23.487+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:43:23.496+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:43:23.513+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.059 seconds
+[2025-09-03T09:43:54.436+0000] {processor.py:157} INFO - Started process (PID=35) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:43:54.438+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:43:54.440+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:43:54.439+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:43:54.511+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:43:54.496+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:43:54.515+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:43:54.534+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.102 seconds
+[2025-09-03T09:44:24.953+0000] {processor.py:157} INFO - Started process (PID=36) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:44:24.956+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:44:24.957+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:44:24.957+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:44:24.994+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:44:24.988+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:44:24.997+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:44:25.014+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.063 seconds
+[2025-09-03T09:44:55.239+0000] {processor.py:157} INFO - Started process (PID=37) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:44:55.241+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:44:55.242+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:44:55.241+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:44:55.276+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:44:55.269+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:44:55.279+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:44:55.301+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.065 seconds
+[2025-09-03T09:45:25.490+0000] {processor.py:157} INFO - Started process (PID=38) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:45:25.493+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:45:25.494+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:45:25.494+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:45:25.538+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:45:25.531+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:45:25.541+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:45:25.563+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.077 seconds
+[2025-09-03T09:45:55.767+0000] {processor.py:157} INFO - Started process (PID=39) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:45:55.768+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:45:55.769+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:45:55.769+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:45:55.806+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:45:55.799+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:45:55.808+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:45:55.827+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.063 seconds
+[2025-09-03T09:46:26.649+0000] {processor.py:157} INFO - Started process (PID=40) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:46:26.651+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T09:46:26.654+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:46:26.653+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:46:26.699+0000] {logging_mixin.py:151} INFO - [2025-09-03T09:46:26.691+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T09:46:26.702+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T09:46:26.736+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.091 seconds
+[2025-09-03T10:03:19.038+0000] {processor.py:157} INFO - Started process (PID=74) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:03:19.040+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:03:19.042+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:03:19.041+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:03:19.093+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:03:19.081+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:03:19.096+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:03:19.131+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.097 seconds
+[2025-09-03T10:03:49.872+0000] {processor.py:157} INFO - Started process (PID=75) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:03:49.874+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:03:49.876+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:03:49.876+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:03:49.924+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:03:49.914+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:03:49.928+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:03:49.981+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.113 seconds
+[2025-09-03T10:04:20.146+0000] {processor.py:157} INFO - Started process (PID=76) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:04:20.147+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:04:20.148+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:04:20.148+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:04:20.199+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:04:20.190+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:04:20.202+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:04:20.229+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.095 seconds
+[2025-09-03T10:04:50.344+0000] {processor.py:157} INFO - Started process (PID=77) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:04:50.345+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:04:50.346+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:04:50.346+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:04:50.375+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:04:50.370+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:04:50.377+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:04:50.399+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.059 seconds
+[2025-09-03T10:05:20.777+0000] {processor.py:157} INFO - Started process (PID=78) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:05:20.778+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:05:20.780+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:05:20.779+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:05:20.814+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:05:20.809+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:05:20.816+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:05:20.836+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.063 seconds
+[2025-09-03T10:05:50.897+0000] {processor.py:157} INFO - Started process (PID=79) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:05:50.899+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:05:50.901+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:05:50.900+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:05:50.932+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:05:50.927+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:05:50.934+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:05:50.958+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.066 seconds
+[2025-09-03T10:06:21.253+0000] {processor.py:157} INFO - Started process (PID=80) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:06:21.255+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:06:21.257+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:06:21.256+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:06:21.291+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:06:21.285+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:06:21.294+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:06:21.319+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.070 seconds
+[2025-09-03T10:06:51.588+0000] {processor.py:157} INFO - Started process (PID=81) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:06:51.592+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:06:51.598+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:06:51.595+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:06:51.648+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:06:51.638+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:06:51.651+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:06:51.673+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.087 seconds
+[2025-09-03T10:07:22.715+0000] {processor.py:157} INFO - Started process (PID=82) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:07:22.717+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:07:22.718+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:07:22.718+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:07:22.770+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:07:22.759+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:07:22.774+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:07:22.799+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.089 seconds
+[2025-09-03T10:07:52.970+0000] {processor.py:157} INFO - Started process (PID=83) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:07:52.971+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:07:52.973+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:07:52.972+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:07:52.995+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:07:52.991+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:07:52.996+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:07:53.016+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.050 seconds
+[2025-09-03T10:08:23.310+0000] {processor.py:157} INFO - Started process (PID=84) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:08:23.312+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:08:23.314+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:08:23.313+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:08:23.362+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:08:23.356+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:08:23.366+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:08:23.387+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.081 seconds
+[2025-09-03T10:08:54.402+0000] {processor.py:157} INFO - Started process (PID=85) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:08:54.404+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:08:54.405+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:08:54.405+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:08:54.446+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:08:54.439+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:08:54.449+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:08:54.475+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.078 seconds
+[2025-09-03T10:09:24.713+0000] {processor.py:157} INFO - Started process (PID=86) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:09:24.715+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:09:24.717+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:09:24.717+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:09:24.779+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:09:24.767+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:09:24.783+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:09:24.825+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.117 seconds
+[2025-09-03T10:09:55.889+0000] {processor.py:157} INFO - Started process (PID=87) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:09:55.891+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:09:55.894+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:09:55.893+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:09:55.947+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:09:55.939+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:09:55.952+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:09:55.999+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.120 seconds
+[2025-09-03T10:10:26.130+0000] {processor.py:157} INFO - Started process (PID=88) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:10:26.131+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:10:26.135+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:10:26.135+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:10:26.182+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:10:26.175+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:10:26.185+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:10:26.206+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.080 seconds
+[2025-09-03T10:10:56.738+0000] {processor.py:157} INFO - Started process (PID=89) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:10:56.741+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:10:56.745+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:10:56.744+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:10:56.804+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:10:56.794+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:10:56.809+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:10:56.869+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.139 seconds
+[2025-09-03T10:11:16.295+0000] {processor.py:157} INFO - Started process (PID=90) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:11:16.297+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:11:16.301+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:16.300+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:11:16.442+0000] {processor.py:839} INFO - DAG(s) dict_keys(['example_hello_world']) retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:11:16.864+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:16.863+0000] {manager.py:501} INFO - Created Permission View: can delete on DAG:example_hello_world
+[2025-09-03T10:11:16.897+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:16.897+0000] {manager.py:501} INFO - Created Permission View: can read on DAG:example_hello_world
+[2025-09-03T10:11:16.921+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:16.920+0000] {manager.py:501} INFO - Created Permission View: can edit on DAG:example_hello_world
+[2025-09-03T10:11:16.985+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:16.984+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2025-09-03T10:11:17.297+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:17.296+0000] {dag.py:2929} INFO - Creating ORM DAG for example_hello_world
+[2025-09-03T10:11:17.310+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:17.310+0000] {dag.py:3677} INFO - Setting next_dagrun for example_hello_world to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-03T10:11:17.342+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 1.056 seconds
+[2025-09-03T10:11:17.405+0000] {processor.py:157} INFO - Started process (PID=91) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:11:17.407+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:11:17.409+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:17.408+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:11:17.448+0000] {processor.py:839} INFO - DAG(s) dict_keys(['example_hello_world']) retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:11:17.465+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:17.465+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2025-09-03T10:11:17.508+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:17.508+0000] {dag.py:3677} INFO - Setting next_dagrun for example_hello_world to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-03T10:11:17.572+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.171 seconds
+[2025-09-03T10:11:17.667+0000] {processor.py:157} INFO - Started process (PID=92) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:11:17.669+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:11:17.673+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:17.673+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:11:17.736+0000] {processor.py:839} INFO - DAG(s) dict_keys(['example_hello_world']) retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:11:17.781+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:17.781+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2025-09-03T10:11:17.838+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:17.836+0000] {dag.py:3677} INFO - Setting next_dagrun for example_hello_world to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-03T10:11:17.894+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.233 seconds
+[2025-09-03T10:11:29.981+0000] {processor.py:157} INFO - Started process (PID=93) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:11:29.983+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:11:29.985+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:29.985+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:11:30.054+0000] {processor.py:839} INFO - DAG(s) dict_keys(['example_hello_world']) retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:11:30.073+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:30.073+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2025-09-03T10:11:30.097+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:11:30.097+0000] {dag.py:3677} INFO - Setting next_dagrun for example_hello_world to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-03T10:11:30.127+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.151 seconds
+[2025-09-03T10:12:00.899+0000] {processor.py:157} INFO - Started process (PID=94) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:12:00.901+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:12:00.902+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:12:00.902+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:12:00.943+0000] {processor.py:839} INFO - DAG(s) dict_keys(['example_hello_world']) retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:12:00.975+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:12:00.975+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2025-09-03T10:12:01.000+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:12:01.000+0000] {dag.py:3677} INFO - Setting next_dagrun for example_hello_world to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-03T10:12:01.022+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.126 seconds
+[2025-09-03T10:12:31.486+0000] {processor.py:157} INFO - Started process (PID=95) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:12:31.489+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:12:31.490+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:12:31.490+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:12:31.550+0000] {processor.py:839} INFO - DAG(s) dict_keys(['example_hello_world']) retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:12:31.601+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:12:31.600+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2025-09-03T10:12:31.644+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:12:31.643+0000] {dag.py:3677} INFO - Setting next_dagrun for example_hello_world to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-03T10:12:31.683+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.202 seconds
+[2025-09-03T10:12:33.549+0000] {processor.py:157} INFO - Started process (PID=96) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:12:33.551+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:12:33.555+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:12:33.554+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:12:33.622+0000] {processor.py:839} INFO - DAG(s) dict_keys(['example_hello_world']) retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:12:33.646+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:12:33.645+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2025-09-03T10:12:33.663+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:12:33.663+0000] {dag.py:3677} INFO - Setting next_dagrun for example_hello_world to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-03T10:12:33.689+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.143 seconds
+[2025-09-03T10:13:04.485+0000] {processor.py:157} INFO - Started process (PID=97) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:04.488+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:04.491+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:04.490+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:04.544+0000] {processor.py:839} INFO - DAG(s) dict_keys(['example_hello_world']) retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:04.589+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:04.589+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2025-09-03T10:13:04.610+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:04.610+0000] {dag.py:3677} INFO - Setting next_dagrun for example_hello_world to 2025-09-02T00:00:00+00:00, run_after=2025-09-03T00:00:00+00:00
+[2025-09-03T10:13:04.634+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.154 seconds
+[2025-09-03T10:13:05.345+0000] {processor.py:157} INFO - Started process (PID=98) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.347+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:05.348+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:05.348+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.405+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:05.398+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:05.407+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.434+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.092 seconds
+[2025-09-03T10:13:05.493+0000] {processor.py:157} INFO - Started process (PID=99) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.494+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:05.496+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:05.495+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.531+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:05.521+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:05.533+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.552+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.063 seconds
+[2025-09-03T10:13:05.622+0000] {processor.py:157} INFO - Started process (PID=100) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.623+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:05.624+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:05.624+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.665+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:05.655+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:05.667+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.694+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.076 seconds
+[2025-09-03T10:13:05.747+0000] {processor.py:157} INFO - Started process (PID=101) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.748+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:05.749+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:05.749+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.777+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:05.769+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:05.780+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.811+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.068 seconds
+[2025-09-03T10:13:05.860+0000] {processor.py:157} INFO - Started process (PID=102) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.861+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:05.862+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:05.862+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.888+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:05.882+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:05.890+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.908+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.051 seconds
+[2025-09-03T10:13:05.958+0000] {processor.py:157} INFO - Started process (PID=103) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.960+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:05.961+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:05.961+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:05.988+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:05.982+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:05.991+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.010+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.056 seconds
+[2025-09-03T10:13:06.070+0000] {processor.py:157} INFO - Started process (PID=104) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.071+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:06.074+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:06.073+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.115+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:06.105+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:06.118+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.153+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.088 seconds
+[2025-09-03T10:13:06.225+0000] {processor.py:157} INFO - Started process (PID=105) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.227+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:06.228+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:06.228+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.276+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:06.267+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:06.279+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.322+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.103 seconds
+[2025-09-03T10:13:06.404+0000] {processor.py:157} INFO - Started process (PID=106) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.408+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:06.412+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:06.410+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.458+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:06.451+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:06.461+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.487+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.089 seconds
+[2025-09-03T10:13:06.560+0000] {processor.py:157} INFO - Started process (PID=107) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.562+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:06.564+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:06.564+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.615+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:06.603+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:06.618+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.663+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.109 seconds
+[2025-09-03T10:13:06.745+0000] {processor.py:157} INFO - Started process (PID=108) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.748+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:06.750+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:06.750+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.786+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:06.778+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:06.789+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.828+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.091 seconds
+[2025-09-03T10:13:06.898+0000] {processor.py:157} INFO - Started process (PID=109) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.899+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:06.901+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:06.901+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.948+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:06.939+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:06.951+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:06.984+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.092 seconds
+[2025-09-03T10:13:38.046+0000] {processor.py:157} INFO - Started process (PID=110) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:38.047+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:13:38.050+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:38.049+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:38.108+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:13:38.097+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:13:38.112+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:13:38.147+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.105 seconds
+[2025-09-03T10:14:08.266+0000] {processor.py:157} INFO - Started process (PID=111) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:14:08.268+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:14:08.269+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:14:08.269+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:14:08.309+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:14:08.300+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:14:08.312+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:14:08.334+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.072 seconds
+[2025-09-03T10:14:38.407+0000] {processor.py:157} INFO - Started process (PID=112) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:14:38.409+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:14:38.410+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:14:38.410+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:14:38.447+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:14:38.441+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:14:38.449+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:14:38.470+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.066 seconds
+[2025-09-03T10:15:09.510+0000] {processor.py:157} INFO - Started process (PID=113) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:15:09.511+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:15:09.514+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:15:09.513+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:15:09.559+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:15:09.551+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:15:09.562+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:15:09.590+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.084 seconds
+[2025-09-03T10:15:39.706+0000] {processor.py:157} INFO - Started process (PID=114) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:15:39.708+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:15:39.709+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:15:39.709+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:15:39.752+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:15:39.743+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:15:39.754+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:15:39.779+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.076 seconds
+[2025-09-03T10:16:10.731+0000] {processor.py:157} INFO - Started process (PID=115) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:16:10.733+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:16:10.735+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:16:10.735+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:16:10.783+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:16:10.774+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:16:10.786+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:16:10.808+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.080 seconds
+[2025-09-03T10:16:41.678+0000] {processor.py:157} INFO - Started process (PID=116) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:16:41.680+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:16:41.682+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:16:41.681+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:16:41.730+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:16:41.723+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:16:41.732+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:16:41.756+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.082 seconds
+[2025-09-03T10:17:11.875+0000] {processor.py:157} INFO - Started process (PID=117) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:17:11.879+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:17:11.882+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:17:11.881+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:17:11.931+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:17:11.921+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:17:11.935+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:17:11.971+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.102 seconds
+[2025-09-03T10:17:42.683+0000] {processor.py:157} INFO - Started process (PID=118) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:17:42.684+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:17:42.686+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:17:42.685+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:17:42.712+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:17:42.704+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:17:42.716+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:17:42.736+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.056 seconds
+[2025-09-03T10:18:13.752+0000] {processor.py:157} INFO - Started process (PID=119) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:18:13.754+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:18:13.756+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:18:13.755+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:18:13.809+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:18:13.797+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:18:13.814+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:18:13.837+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.091 seconds
+[2025-09-03T10:18:44.807+0000] {processor.py:157} INFO - Started process (PID=120) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:18:44.809+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:18:44.810+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:18:44.810+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:18:44.856+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:18:44.846+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:18:44.858+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:18:44.880+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.075 seconds
+[2025-09-03T10:19:15.727+0000] {processor.py:157} INFO - Started process (PID=121) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:19:15.728+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:19:15.730+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:19:15.730+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:19:15.770+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:19:15.764+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:19:15.775+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:19:15.796+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.072 seconds
+[2025-09-03T10:19:46.095+0000] {processor.py:157} INFO - Started process (PID=122) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:19:46.098+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:19:46.099+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:19:46.099+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:19:46.142+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:19:46.135+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:19:46.147+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:19:46.186+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.094 seconds
+[2025-09-03T10:20:17.142+0000] {processor.py:157} INFO - Started process (PID=123) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:20:17.144+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:20:17.146+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:20:17.146+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:20:17.189+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:20:17.179+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:20:17.194+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:20:17.219+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.080 seconds
+[2025-09-03T10:20:47.356+0000] {processor.py:157} INFO - Started process (PID=124) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:20:47.363+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:20:47.370+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:20:47.367+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:20:47.434+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:20:47.422+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:20:47.438+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:20:47.484+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.168 seconds
+[2025-09-03T10:21:18.210+0000] {processor.py:157} INFO - Started process (PID=125) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:21:18.212+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:21:18.213+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:21:18.213+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:21:18.242+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:21:18.236+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:21:18.245+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:21:18.288+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.085 seconds
+[2025-09-03T10:21:48.959+0000] {processor.py:157} INFO - Started process (PID=126) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:21:48.960+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:21:48.962+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:21:48.961+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:21:48.999+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:21:48.988+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:21:49.002+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:21:49.039+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.084 seconds
+[2025-09-03T10:22:19.118+0000] {processor.py:157} INFO - Started process (PID=127) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:22:19.120+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:22:19.122+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:22:19.121+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:22:19.166+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:22:19.157+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:22:19.171+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:22:19.195+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.081 seconds
+[2025-09-03T10:22:49.728+0000] {processor.py:157} INFO - Started process (PID=128) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:22:49.729+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:22:49.731+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:22:49.730+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:22:49.768+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:22:49.757+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:22:49.772+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:22:49.791+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.066 seconds
+[2025-09-03T10:23:20.530+0000] {processor.py:157} INFO - Started process (PID=129) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:23:20.531+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:23:20.532+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:23:20.532+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:23:20.551+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:23:20.548+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:23:20.553+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:23:20.573+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.047 seconds
+[2025-09-03T10:23:51.506+0000] {processor.py:157} INFO - Started process (PID=130) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:23:51.507+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:23:51.508+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:23:51.508+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:23:51.529+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:23:51.526+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:23:51.531+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:23:51.552+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.051 seconds
+[2025-09-03T10:24:22.006+0000] {processor.py:157} INFO - Started process (PID=131) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:24:22.008+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:24:22.010+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:24:22.010+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:24:22.037+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:24:22.032+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:24:22.039+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:24:22.059+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.060 seconds
+[2025-09-03T10:24:52.525+0000] {processor.py:157} INFO - Started process (PID=132) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:24:52.526+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:24:52.527+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:24:52.527+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:24:52.547+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:24:52.542+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:24:52.549+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:24:52.568+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.046 seconds
+[2025-09-03T10:25:22.740+0000] {processor.py:157} INFO - Started process (PID=133) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:25:22.741+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:25:22.742+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:25:22.742+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:25:22.761+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:25:22.757+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:25:22.762+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:25:22.780+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.043 seconds
+[2025-09-03T10:25:52.968+0000] {processor.py:157} INFO - Started process (PID=134) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:25:52.969+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:25:52.970+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:25:52.970+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:25:52.987+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:25:52.984+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:25:52.989+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:25:53.007+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.043 seconds
+[2025-09-03T10:26:23.470+0000] {processor.py:157} INFO - Started process (PID=135) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:26:23.471+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:26:23.472+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:26:23.472+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:26:23.490+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:26:23.487+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:26:23.492+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:26:23.509+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.043 seconds
+[2025-09-03T10:26:53.719+0000] {processor.py:157} INFO - Started process (PID=136) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:26:53.721+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:26:53.722+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:26:53.721+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:26:53.768+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:26:53.764+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:26:53.770+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:26:53.789+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.073 seconds
+[2025-09-03T10:27:24.815+0000] {processor.py:157} INFO - Started process (PID=137) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:27:24.817+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:27:24.818+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:27:24.818+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:27:24.837+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:27:24.833+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:27:24.839+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:27:24.855+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.043 seconds
+[2025-09-03T10:27:55.856+0000] {processor.py:157} INFO - Started process (PID=138) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:27:55.858+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:27:55.860+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:27:55.859+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:27:56.013+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:27:55.995+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:27:56.018+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:27:56.043+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.191 seconds
+[2025-09-03T10:28:26.207+0000] {processor.py:157} INFO - Started process (PID=139) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:28:26.208+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:28:26.210+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:28:26.209+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:28:26.228+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:28:26.224+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:28:26.230+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:28:26.249+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.045 seconds
+[2025-09-03T10:28:57.305+0000] {processor.py:157} INFO - Started process (PID=140) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:28:57.307+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:28:57.308+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:28:57.307+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:28:57.324+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:28:57.321+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:28:57.326+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:28:57.344+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.042 seconds
+[2025-09-03T10:29:28.379+0000] {processor.py:157} INFO - Started process (PID=141) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:29:28.381+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:29:28.382+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:29:28.382+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:29:28.415+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:29:28.410+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:29:28.417+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:29:28.439+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.062 seconds
+[2025-09-03T10:29:59.347+0000] {processor.py:157} INFO - Started process (PID=142) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:29:59.348+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:29:59.349+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:29:59.349+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:29:59.382+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:29:59.378+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:29:59.383+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:29:59.402+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.058 seconds
+[2025-09-03T10:30:29.522+0000] {processor.py:157} INFO - Started process (PID=143) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:30:29.525+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:30:29.527+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:30:29.526+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:30:29.594+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:30:29.580+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:30:29.599+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:30:29.625+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.108 seconds
+[2025-09-03T10:31:00.056+0000] {processor.py:157} INFO - Started process (PID=144) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:31:00.058+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:31:00.059+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:31:00.059+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:31:00.164+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:31:00.155+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:31:00.167+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:31:00.202+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.148 seconds
+[2025-09-03T10:31:31.077+0000] {processor.py:157} INFO - Started process (PID=145) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:31:31.079+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:31:31.080+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:31:31.080+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:31:31.170+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:31:31.149+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:31:31.173+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:31:31.193+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.120 seconds
+[2025-09-03T10:32:01.340+0000] {processor.py:157} INFO - Started process (PID=146) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:32:01.341+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:32:01.342+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:32:01.342+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:32:01.363+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:32:01.359+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:32:01.364+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:32:01.383+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.047 seconds
+[2025-09-03T10:32:31.666+0000] {processor.py:157} INFO - Started process (PID=147) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:32:31.668+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:32:31.669+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:32:31.668+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:32:31.697+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:32:31.691+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:32:31.700+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:32:31.720+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.057 seconds
+[2025-09-03T10:33:02.860+0000] {processor.py:157} INFO - Started process (PID=148) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:33:02.862+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:33:02.864+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:33:02.863+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:33:02.908+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:33:02.898+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:33:02.913+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:33:02.941+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.084 seconds
+[2025-09-03T10:33:33.178+0000] {processor.py:157} INFO - Started process (PID=149) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:33:33.181+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:33:33.182+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:33:33.182+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:33:33.227+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:33:33.221+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:33:33.229+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:33:33.246+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.071 seconds
+[2025-09-03T10:34:04.155+0000] {processor.py:157} INFO - Started process (PID=150) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:34:04.156+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:34:04.157+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:34:04.157+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:34:04.176+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:34:04.172+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:34:04.178+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:34:04.195+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.042 seconds
+[2025-09-03T10:34:34.457+0000] {processor.py:157} INFO - Started process (PID=151) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:34:34.458+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:34:34.460+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:34:34.459+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:34:34.481+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:34:34.474+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:34:34.482+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:34:34.498+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.043 seconds
+[2025-09-03T10:35:05.272+0000] {processor.py:157} INFO - Started process (PID=152) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:35:05.273+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:35:05.275+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:35:05.274+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:35:05.294+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:35:05.290+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:35:05.297+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:35:05.317+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.047 seconds
+[2025-09-03T10:35:35.911+0000] {processor.py:157} INFO - Started process (PID=153) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:35:35.913+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:35:35.914+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:35:35.914+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:35:35.961+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:35:35.953+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:35:35.963+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:35:35.987+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.080 seconds
+[2025-09-03T10:36:06.802+0000] {processor.py:157} INFO - Started process (PID=154) to work on /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:36:06.804+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/kafka_stream.py for tasks to queue
+[2025-09-03T10:36:06.805+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:36:06.805+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:36:06.836+0000] {logging_mixin.py:151} INFO - [2025-09-03T10:36:06.829+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/kafka_stream.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/opt/airflow/dags/kafka_stream.py", line 6, in <module>
+    from task.api_data import api_weather
+ModuleNotFoundError: No module named 'task'
+[2025-09-03T10:36:06.838+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/kafka_stream.py
+[2025-09-03T10:36:06.855+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/kafka_stream.py took 0.056 seconds

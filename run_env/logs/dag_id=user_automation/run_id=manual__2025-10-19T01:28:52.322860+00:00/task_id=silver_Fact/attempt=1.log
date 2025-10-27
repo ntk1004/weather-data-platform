@@ -1,0 +1,28 @@
+[2025-10-19T01:29:48.096+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: user_automation.silver_Fact manual__2025-10-19T01:28:52.322860+00:00 [queued]>
+[2025-10-19T01:29:48.105+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: user_automation.silver_Fact manual__2025-10-19T01:28:52.322860+00:00 [queued]>
+[2025-10-19T01:29:48.105+0000] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2025-10-19T01:29:48.116+0000] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): silver_Fact> on 2025-10-19 01:28:52.322860+00:00
+[2025-10-19T01:29:48.123+0000] {standard_task_runner.py:57} INFO - Started process 576 to run task
+[2025-10-19T01:29:48.126+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'user_automation', 'silver_Fact', 'manual__2025-10-19T01:28:52.322860+00:00', '--job-id', '19', '--raw', '--subdir', 'DAGS_FOLDER/kafka_stream.py', '--cfg-path', '/tmp/tmp5l3x2p7l']
+[2025-10-19T01:29:48.130+0000] {standard_task_runner.py:85} INFO - Job 19: Subtask silver_Fact
+[2025-10-19T01:29:48.176+0000] {task_command.py:415} INFO - Running <TaskInstance: user_automation.silver_Fact manual__2025-10-19T01:28:52.322860+00:00 [running]> on host 9db3001b9cc5
+[2025-10-19T01:29:48.274+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airscholar' AIRFLOW_CTX_DAG_ID='user_automation' AIRFLOW_CTX_TASK_ID='silver_Fact' AIRFLOW_CTX_EXECUTION_DATE='2025-10-19T01:28:52.322860+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-19T01:28:52.322860+00:00'
+[2025-10-19T01:30:01.768+0000] {taskinstance.py:1935} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 192, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 209, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/task/silver_Fact.py", line 39, in silver_Fact
+    .load("weather_code.csv")
+  File "/home/airflow/.local/lib/python3.10/site-packages/pyspark/sql/readwriter.py", line 307, in load
+    return self._df(self._jreader.load(path))
+  File "/home/airflow/.local/lib/python3.10/site-packages/py4j/java_gateway.py", line 1322, in __call__
+    return_value = get_return_value(
+  File "/home/airflow/.local/lib/python3.10/site-packages/pyspark/errors/exceptions/captured.py", line 185, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.AnalysisException: [PATH_NOT_FOUND] Path does not exist: file:/app/weather_code.csv.
+[2025-10-19T01:30:01.807+0000] {taskinstance.py:1398} INFO - Marking task as FAILED. dag_id=user_automation, task_id=silver_Fact, execution_date=20251019T012852, start_date=20251019T012948, end_date=20251019T013001
+[2025-10-19T01:30:01.830+0000] {standard_task_runner.py:104} ERROR - Failed to execute job 19 for task silver_Fact ([PATH_NOT_FOUND] Path does not exist: file:/app/weather_code.csv.; 576)
+[2025-10-19T01:30:03.262+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 1
+[2025-10-19T01:30:03.284+0000] {taskinstance.py:2776} INFO - 0 downstream tasks scheduled from follow-on schedule check

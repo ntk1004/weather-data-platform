@@ -1,0 +1,17 @@
+[2025-10-27T19:54:01.653+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: user_automation.api manual__2025-10-27T19:53:58.165546+00:00 [queued]>
+[2025-10-27T19:54:01.662+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: user_automation.api manual__2025-10-27T19:53:58.165546+00:00 [queued]>
+[2025-10-27T19:54:01.662+0000] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2025-10-27T19:54:01.673+0000] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): api> on 2025-10-27 19:53:58.165546+00:00
+[2025-10-27T19:54:01.679+0000] {standard_task_runner.py:57} INFO - Started process 92 to run task
+[2025-10-27T19:54:01.684+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'user_automation', 'api', 'manual__2025-10-27T19:53:58.165546+00:00', '--job-id', '37', '--raw', '--subdir', 'DAGS_FOLDER/kafka_stream.py', '--cfg-path', '/tmp/tmphuod66tj']
+[2025-10-27T19:54:01.689+0000] {standard_task_runner.py:85} INFO - Job 37: Subtask api
+[2025-10-27T19:54:01.740+0000] {task_command.py:415} INFO - Running <TaskInstance: user_automation.api manual__2025-10-27T19:53:58.165546+00:00 [running]> on host 7f5d21642e48
+[2025-10-27T19:54:01.802+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airscholar' AIRFLOW_CTX_DAG_ID='user_automation' AIRFLOW_CTX_TASK_ID='api' AIRFLOW_CTX_EXECUTION_DATE='2025-10-27T19:53:58.165546+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-27T19:53:58.165546+00:00'
+[2025-10-27T19:54:03.573+0000] {logging_mixin.py:151} INFO - Coordinates: 34.06025695800781°N -118.23432922363281°E
+[2025-10-27T19:54:03.573+0000] {logging_mixin.py:151} INFO - Elevation: 91.0 m asl
+[2025-10-27T19:54:03.574+0000] {logging_mixin.py:151} INFO - Timezone: b'America/Los_Angeles'b'GMT-7'
+[2025-10-27T19:54:03.574+0000] {logging_mixin.py:151} INFO - Timezone difference to GMT+0: -25200s
+[2025-10-27T19:54:03.661+0000] {python.py:194} INFO - Done. Returned value was: None
+[2025-10-27T19:54:03.672+0000] {taskinstance.py:1398} INFO - Marking task as SUCCESS. dag_id=user_automation, task_id=api, execution_date=20251027T195358, start_date=20251027T195401, end_date=20251027T195403
+[2025-10-27T19:54:03.721+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2025-10-27T19:54:03.762+0000] {taskinstance.py:2776} INFO - 1 downstream tasks scheduled from follow-on schedule check

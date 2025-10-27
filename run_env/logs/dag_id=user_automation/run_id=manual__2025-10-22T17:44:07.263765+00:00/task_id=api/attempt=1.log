@@ -1,0 +1,36 @@
+[2025-10-22T17:44:08.634+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: user_automation.api manual__2025-10-22T17:44:07.263765+00:00 [queued]>
+[2025-10-22T17:44:08.641+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: user_automation.api manual__2025-10-22T17:44:07.263765+00:00 [queued]>
+[2025-10-22T17:44:08.641+0000] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2025-10-22T17:44:08.650+0000] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): api> on 2025-10-22 17:44:07.263765+00:00
+[2025-10-22T17:44:08.655+0000] {standard_task_runner.py:57} INFO - Started process 226 to run task
+[2025-10-22T17:44:08.658+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'user_automation', 'api', 'manual__2025-10-22T17:44:07.263765+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/kafka_stream.py', '--cfg-path', '/tmp/tmp8krtvrra']
+[2025-10-22T17:44:08.661+0000] {standard_task_runner.py:85} INFO - Job 5: Subtask api
+[2025-10-22T17:44:08.703+0000] {task_command.py:415} INFO - Running <TaskInstance: user_automation.api manual__2025-10-22T17:44:07.263765+00:00 [running]> on host 84f1df16750c
+[2025-10-22T17:44:08.758+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airscholar' AIRFLOW_CTX_DAG_ID='user_automation' AIRFLOW_CTX_TASK_ID='api' AIRFLOW_CTX_EXECUTION_DATE='2025-10-22T17:44:07.263765+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-22T17:44:07.263765+00:00'
+[2025-10-22T17:44:08.976+0000] {taskinstance.py:1935} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 192, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/operators/python.py", line 209, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/task/api.py", line 10, in api
+    cache_session = requests_cache.CachedSession('.cache', expire_after = 3600)
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests_cache/session.py", line 62, in __init__
+    self.cache = init_backend(cache_name, backend, serializer=serializer, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests_cache/backends/__init__.py", line 92, in init_backend
+    return BACKEND_CLASSES[backend](cache_name, **kwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests_cache/backends/sqlite.py", line 62, in __init__
+    self.responses: SQLiteDict = SQLiteDict(db_path, table_name='responses', **skwargs)
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests_cache/backends/sqlite.py", line 226, in __init__
+    self.init_db()
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests_cache/backends/sqlite.py", line 231, in init_db
+    with self.connection(commit=True) as con:
+  File "/usr/local/lib/python3.10/contextlib.py", line 135, in __enter__
+    return next(self.gen)
+  File "/home/airflow/.local/lib/python3.10/site-packages/requests_cache/backends/sqlite.py", line 253, in connection
+    self._connection = sqlite3.connect(self.db_path, **self.connection_kwargs)
+sqlite3.OperationalError: unable to open database file
+[2025-10-22T17:44:08.983+0000] {taskinstance.py:1398} INFO - Marking task as FAILED. dag_id=user_automation, task_id=api, execution_date=20251022T174407, start_date=20251022T174408, end_date=20251022T174408
+[2025-10-22T17:44:08.990+0000] {standard_task_runner.py:104} ERROR - Failed to execute job 5 for task api (unable to open database file; 226)
+[2025-10-22T17:44:09.030+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 1
+[2025-10-22T17:44:09.051+0000] {taskinstance.py:2776} INFO - 0 downstream tasks scheduled from follow-on schedule check
